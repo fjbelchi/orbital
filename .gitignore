@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+target/
+
+# build output
+dist/
+dist-tauri/
+
+# environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# tauri
+src-tauri/target/
+src-tauri/WixTools/
+src-tauri/icons/
+
+# test coverage
+coverage/
+
+# logs
+*.log
+
+# claude code state (keep skills and commands)
+.claude/implementer-state.json
+.claude/reports/
